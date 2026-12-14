@@ -66,3 +66,4 @@ Yes, each connection opens its own tab set, and you can switch between MySQL, Po
 HeidiSQL is a project of the HeidiSQL team. MySQL, PostgreSQL, and SQL Server are trademarks of their respective owners. This page refers to the portable 12 build only.
 
 <!-- m:66499773be -->
+
